@@ -32,3 +32,37 @@
             background: var(--oak);
             color: #fff;
         }
+
+.footer-terms {
+    max-width: 900px;
+    margin: 40px auto;
+    padding: 30px 20px;
+    text-align: left;
+    border-top: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+.footer-terms h3 {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.footer-terms .terms-intro,
+.footer-terms .terms-closing {
+    color: #c99b72;
+    font-weight: 600;
+    margin: 20px 0;
+}
+
+.footer-terms ol {
+    padding-left: 25px;
+}
+
+.footer-terms li {
+    margin-bottom: 12px;
+    line-height: 1.7;
+}
+
+.footer-terms .terms-closing {
+    text-align: center;
+    margin-top: 25px;
+}
